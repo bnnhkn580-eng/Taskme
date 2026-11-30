@@ -1,0 +1,17 @@
+{
+  "name": "growthwave-api",
+  "version": "1.0.0",
+  "description": "GrowthWave Capital Backend API with Firebase Firestore",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "firebase-admin": "^13.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
